@@ -1,0 +1,242 @@
+[
+	{
+		"n": 1,
+		"slug": "001-literary-kinds-and-genres",
+		"title": {
+			"en": "Literary kinds and genres",
+			"ua": "Літературні роди і жанри"
+		}
+	},
+	{
+		"n": 2,
+		"slug": "002-figures-of-speech",
+		"title": {
+			"en": "Figures of speech",
+			"ua": "Художні засоби"
+		}
+	},
+	{
+		"n": 9,
+		"slug": "009-folk-songs-ballads-and-the-songs-of-marusia-churai",
+		"title": {
+			"en": "Folk songs, ballads and the songs of Marusia Churai",
+			"ua": "Народні ліричні пісні та балади. Пісні Марусі Чурай"
+		}
+	},
+	{
+		"n": 10,
+		"slug": "010-historical-songs-and-dumas",
+		"title": {
+			"en": "Historical songs and dumas",
+			"ua": "Історичні пісні та думи"
+		}
+	},
+	{
+		"n": 19,
+		"slug": "019-the-tale-of-bygone-years",
+		"title": {
+			"en": "The Tale of Bygone Years",
+			"ua": "«Повість минулих літ»"
+		}
+	},
+	{
+		"n": 20,
+		"slug": "020-the-tale-of-ihors-campaign",
+		"title": {
+			"en": "The Tale of Ihor's Campaign",
+			"ua": "«Слово про похід Ігорів»"
+		}
+	},
+	{
+		"n": 21,
+		"slug": "021-hryhorii-skovoroda",
+		"title": {
+			"en": "Hryhorii Skovoroda",
+			"ua": "Григорій Сковорода"
+		}
+	},
+	{
+		"n": 27,
+		"slug": "027-kotliarevsky-eneida",
+		"title": {
+			"en": "Kotliarevsky: Eneida",
+			"ua": "Іван Котляревський. «Енеїда»"
+		}
+	},
+	{
+		"n": 28,
+		"slug": "028-kotliarevsky-natalka-from-poltava",
+		"title": {
+			"en": "Kotliarevsky: Natalka from Poltava",
+			"ua": "Іван Котляревський. «Наталка Полтавка»"
+		}
+	},
+	{
+		"n": 35,
+		"slug": "035-shevchenko-kateryna",
+		"title": {
+			"en": "Shevchenko: Kateryna",
+			"ua": "Тарас Шевченко. «Катерина»"
+		}
+	},
+	{
+		"n": 36,
+		"slug": "036-shevchenko-the-political-poems-and-the-testament",
+		"title": {
+			"en": "Shevchenko: the political poems and the Testament",
+			"ua": "Тарас Шевченко. Поезії періоду «Трьох літ» і «Заповіт»"
+		}
+	},
+	{
+		"n": 43,
+		"slug": "043-kulish-the-black-council",
+		"title": {
+			"en": "Kulish: The Black Council",
+			"ua": "Пантелеймон Куліш. «Чорна рада»"
+		}
+	},
+	{
+		"n": 44,
+		"slug": "044-nechui-levytsky-the-kaidash-family",
+		"title": {
+			"en": "Nechui-Levytsky: The Kaidash Family",
+			"ua": "Іван Нечуй-Левицький. «Кайдашева сім’я»"
+		}
+	},
+	{
+		"n": 45,
+		"slug": "045-panas-myrny-do-oxen-low-when-mangers-are-full",
+		"title": {
+			"en": "Panas Myrny: Do Oxen Low When Mangers Are Full?",
+			"ua": "Панас Мирний. «Хіба ревуть воли, як ясла повні?»"
+		}
+	},
+	{
+		"n": 46,
+		"slug": "046-karpenko-kary-martyn-borulia",
+		"title": {
+			"en": "Karpenko-Kary: Martyn Borulia",
+			"ua": "Іван Карпенко-Карий. «Мартин Боруля»"
+		}
+	},
+	{
+		"n": 53,
+		"slug": "053-franko-zakhar-berkut",
+		"title": {
+			"en": "Franko: Zakhar Berkut",
+			"ua": "Іван Франко. «Захар Беркут»"
+		}
+	},
+	{
+		"n": 54,
+		"slug": "054-franko-the-lyric-poem-and-moses",
+		"title": {
+			"en": "Franko: the lyric poem and Moses",
+			"ua": "Іван Франко. «Чого являєшся мені у сні?..» і «Мойсей»"
+		}
+	},
+	{
+		"n": 59,
+		"slug": "059-mykhailo-kotsiubynsky",
+		"title": {
+			"en": "Mykhailo Kotsiubynsky",
+			"ua": "Михайло Коцюбинський"
+		}
+	},
+	{
+		"n": 60,
+		"slug": "060-stefanyk-the-stone-cross",
+		"title": {
+			"en": "Stefanyk: The Stone Cross",
+			"ua": "Василь Стефаник. «Камінний хрест»"
+		}
+	},
+	{
+		"n": 61,
+		"slug": "061-lesia-ukrainka",
+		"title": {
+			"en": "Lesia Ukrainka",
+			"ua": "Леся Українка"
+		}
+	},
+	{
+		"n": 71,
+		"slug": "071-pavlo-tychyna",
+		"title": {
+			"en": "Pavlo Tychyna",
+			"ua": "Павло Тичина"
+		}
+	},
+	{
+		"n": 72,
+		"slug": "072-khvylovy-i-a-romance",
+		"title": {
+			"en": "Khvylovy: I (A Romance)",
+			"ua": "Микола Хвильовий. «Я (Романтика)»"
+		}
+	},
+	{
+		"n": 73,
+		"slug": "073-pidmohylny-the-city",
+		"title": {
+			"en": "Pidmohylny: The City",
+			"ua": "Валер’ян Підмогильний. «Місто»"
+		}
+	},
+	{
+		"n": 74,
+		"slug": "074-mykola-kulish-myna-mazailo",
+		"title": {
+			"en": "Mykola Kulish: Myna Mazailo",
+			"ua": "Микола Куліш. «Мина Мазайло»"
+		}
+	},
+	{
+		"n": 87,
+		"slug": "087-bahriany-the-tiger-trappers",
+		"title": {
+			"en": "Bahriany: The Tiger Trappers",
+			"ua": "Іван Багряний. «Тигролови»"
+		}
+	},
+	{
+		"n": 93,
+		"slug": "093-dovzhenko-the-enchanted-desna",
+		"title": {
+			"en": "Dovzhenko: The Enchanted Desna",
+			"ua": "Олександр Довженко. «Зачарована Десна»"
+		}
+	},
+	{
+		"n": 99,
+		"slug": "099-vasyl-symonenko",
+		"title": {
+			"en": "Vasyl Symonenko",
+			"ua": "Василь Симоненко"
+		}
+	},
+	{
+		"n": 100,
+		"slug": "100-lina-kostenko-marusia-churai",
+		"title": {
+			"en": "Lina Kostenko: Marusia Churai",
+			"ua": "Ліна Костенко. «Маруся Чурай»"
+		}
+	},
+	{
+		"n": 101,
+		"slug": "101-vasyl-stus",
+		"title": {
+			"en": "Vasyl Stus",
+			"ua": "Василь Стус"
+		}
+	},
+	{
+		"n": 113,
+		"slug": "113-postmodernism-and-literature-today",
+		"title": {
+			"en": "Postmodernism and literature today",
+			"ua": "Постмодернізм і сучасна література"
+		}
+	}
+]

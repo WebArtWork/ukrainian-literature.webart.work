@@ -1,0 +1,52 @@
+{
+	"n": 10,
+	"slug": "010-historical-songs-and-dumas",
+	"title": {
+		"en": "Historical songs and dumas",
+		"ua": "Історичні пісні та думи"
+	},
+	"short": {
+		"en": "Historical songs and dumas are folk works about events and heroes of the past, especially the Cossack age. A historical song has stanzas and a melody for singing. A duma is a longer work with lines of unequal length, which kobzars recited in a chant to a kobza or bandura. For example, the «Duma about Marusia Bohuslavka» tells how a captive woman frees seven hundred Cossacks from a Turkish dungeon.",
+		"ua": "Історичні пісні та думи є народними творами про події та героїв минулого, особливо козацької доби. Історична пісня має строфи й мелодію для співу. Дума є довшим твором із нерівними рядками, який кобзарі виконували речитативом під кобзу чи бандуру. Наприклад, «Дума про Марусю Богуславку» розповідає, як полонянка визволяє сімсот козаків із турецької темниці."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "These works arose mainly in the 15th–17th centuries, when Ukrainians fought Turkish and Tatar raids and later rose in the national liberation war led by Bohdan Khmelnytsky. People kept in songs the memory of battles, captivity and leaders. The songs tell not an exact chronicle but the people's judgment: whom they praise and whom they pity. Dumas were performed by kobzars and lirnyks, wandering singers who were often blind.",
+			"rules": "Both genres are lyro-epic: they have events and heroes and also strong feeling. A historical song is built of stanzas with regular rhythm and is sung. A duma has no stanzas of equal length, its lines differ in size, rhymes are often formed by verbs, and it is performed by recitative, half singing and half speaking. A duma usually has three parts: an opening (заспів), the main narrative and a closing glorification with a wish or prayer.",
+			"method": "«Ой Морозе, Морозенку»: the Cossack Morozenko, mourned by all Ukraine; in a fight he falls into the hands of the enemy, who torture him cruelly and then show him Ukraine from a high mound; he is often linked with a colonel of Khmelnytsky's time. «Чи не той то хміль»: praise of Bohdan Khmelnytsky and his victory over the Polish army at Zhovti Vody (1648); it plays on the words «хміль» (hops) and Хмельницький. «Дума про Марусю Богуславку»: on the Black Sea, on a white stone, stands a dungeon where seven hundred Cossacks have suffered for thirty years. Marusia, a priest's daughter from Bohuslav, now living with a Turkish lord, reminds them that tomorrow is Easter. The captives curse her for this reminder. She takes the keys while the lord is at the mosque and frees them. She asks them to tell her parents not to collect a ransom, for she has become Turkish for the sake of luxury.",
+			"example": "For a duma, check the three parts and name the hero's choice. For a song, find the hero, the event and the feeling of the people. In questions about Marusia, keep her two sides: she saves compatriots but does not return home herself. Remember the order: dungeon, question about the day, curse, promise, release, message to parents.",
+			"mistakes": "Task: why does Marusia not flee with the Cossacks: she is afraid of the sea, she has adopted the Turkish way of life, or the Cossacks do not take her? Solution: in her request she says that her parents should not sell land or gather money to ransom her, because she has become Turkish and Muslim. So the answer is the second. The sea is not mentioned as a reason, and the Cossacks do not refuse her. Try it: which holiday does Marusia remind the captives of? (Answer: Easter.)",
+			"practice": "Songs and dumas have variants, and their details differ. Do not read them as exact documents: the prototypes of heroes are often uncertain, and Marusia Bohuslavka is not proven to be a real person. Common mistakes: calling a duma a song with regular stanzas; thinking that Marusia returns home with the freed men; confusing Marusia Bohuslavka with Marusia Churai; believing «Чи не той то хміль» tells of hop growing.",
+			"related": "Folk songs, ballads and the songs of Marusia Churai (#9); Figures of speech (#2); Kulish: The Black Council (#43); Literary kinds and genres (#1)"
+		},
+		"ua": {
+			"idea": "Ці твори виникли переважно в XV–XVII століттях, коли українці боролися з турецькими й татарськими набігами, а згодом піднялися на національно-визвольну війну під проводом Богдана Хмельницького. Народ зберігав у піснях пам’ять про битви, неволю та ватажків. Пісні передають не точну хроніку, а народну оцінку: кого славлять і кого жаліють. Думи виконували кобзарі та лірники, мандрівні співці, які часто були сліпими.",
+			"rules": "Обидва жанри ліро-епічні: у них є події та герої, а також сильне почуття. Історична пісня складається зі строф із рівним ритмом, її співають. Дума не має однакових строф, її рядки різної довжини, рими часто утворюють дієслова, а виконують її речитативом, тобто наполовину співаючи, наполовину промовляючи. Дума зазвичай має три частини: заспів, основну розповідь і кінцеве славослів’я з побажанням чи молитвою.",
+			"method": "«Ой Морозе, Морозенку»: козак Морозенко, за яким плаче вся Україна; у бою він потрапляє до рук ворогів, які жорстоко катують його, а потім показують йому Україну з високої могили; героя часто пов’язують із полковником часів Хмельниччини. «Чи не той то хміль»: прославлення Богдана Хмельницького та його перемоги над польським військом під Жовтими Водами (1648); пісня грає словами «хміль» і Хмельницький. «Дума про Марусю Богуславку»: на Чорному морі, на білому камені, стоїть темниця, де сімсот козаків мучаться тридцять років. Маруся, попівна з Богуслава, яка тепер живе в турецького пана, нагадує їм, що завтра Великдень. Невільники проклинають її за це нагадування. Вона бере ключі, поки пан у мечеті, і визволяє їх. Вона просить переказати батькам, щоб не збирали викупу, бо вона потурчилася заради розкошів.",
+			"example": "Для думи перевірте три частини та назвіть вибір героя. Для пісні знайдіть героя, подію та почуття народу. У запитаннях про Марусю пам’ятайте про два боки образу: вона рятує земляків, але сама додому не повертається. Запам’ятайте порядок: темниця, запитання про день, прокльони, обіцянка, визволення, прохання до батьків.",
+			"mistakes": "Завдання: чому Маруся не тікає з козаками: вона боїться моря, вона прийняла турецький спосіб життя чи козаки її не беруть? Розв’язання: у своєму проханні вона каже, щоб батьки не збували маєтків і не збирали грошей на її викуп, бо вона вже потурчилася й побусурменилася. Отже, правильна друга відповідь. Море не названо причиною, а козаки їй не відмовляють. Спробуйте самі: про яке свято Маруся нагадує невільникам? (Відповідь: про Великдень.)",
+			"practice": "Пісні та думи мають варіанти, і деталі в них відрізняються. Не читайте їх як точні документи: прототипи героїв часто непевні, а реальність Марусі Богуславки не доведена. Типові помилки: називати думу піснею з рівними строфами; думати, що Маруся повертається додому з визволеними; плутати Марусю Богуславку з Марусею Чурай; вважати, що «Чи не той то хміль» розповідає про вирощування хмелю.",
+			"related": "Народні ліричні пісні та балади. Пісні Марусі Чурай (#9); Художні засоби (#2); Пантелеймон Куліш. «Чорна рада» (#43); Літературні роди і жанри (#1)"
+		}
+	}
+}

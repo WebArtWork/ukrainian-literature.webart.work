@@ -1,0 +1,52 @@
+{
+	"n": 93,
+	"slug": "093-dovzhenko-the-enchanted-desna",
+	"title": {
+		"en": "Dovzhenko: The Enchanted Desna",
+		"ua": "Олександр Довженко. «Зачарована Десна»"
+	},
+	"short": {
+		"en": "«The Enchanted Desna» («Зачарована Десна») by Oleksandr Dovzhenko is an autobiographical film story about childhood in a peasant family by the Desna River. The adult author remembers how little Sashko saw the world: nature, work, relatives, joys and fears. For example, after the boy pulls up carrots too early, his great-grandmother curses him, and he decides to do good deeds to make up for his sin. So a funny incident becomes a story about conscience.",
+		"ua": "«Зачарована Десна» Олександра Довженка є автобіографічною кіноповістю про дитинство в селянській родині над Десною. Дорослий автор згадує, як малий Сашко бачив світ: природу, працю, рідних, радощі й страхи. Наприклад, коли хлопчик завчасно повиривав моркву, прабаба Марусина прокляла його, і він вирішив робити добрі справи, щоб спокутувати свій гріх. Так смішний випадок стає розповіддю про совість."
+	},
+	"labels": {
+		"en": [
+			"Author and time",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Автор і час",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Oleksandr Dovzhenko (1894–1956) was a Ukrainian film director and writer, born near Sosnytsia in the Chernihiv region. He is known worldwide for his films, but he also wrote prose. He worked on «The Enchanted Desna» for many years, starting during the Second World War, when he was forced to live far from Ukraine. The work was published in 1956, the year the author died. Far from home, Dovzhenko turned to childhood memories to understand where his sense of beauty and his love for his people came from.",
+			"rules": "The work shows that a person’s character begins in childhood: in the family, in work and in closeness to nature. There are two views of the world. Little Sashko sees everything as a wonder, mixes reality with fantasy and takes the words of adults literally. The adult narrator looks back, thinks about that life and speaks about memory, beauty, poverty and the dignity of working people. So warm humor stands next to serious reflection. The Desna is more than a river: it is a symbol of childhood, purity and the native land. Work in the field and the garden is shown not only as a heavy duty but also as a source of dignity and beauty. The author defends the right to remember one’s past, even a poor one, and not to be ashamed of it.",
+			"method": "A film story (kinopovist) is a prose work written with a film vision: vivid pictures, separate episodes that change like shots, and strong sound and color. The work is autobiographical: it is based on the author’s own childhood. It has no single tense plot but consists of episodes joined by the narrator. Characters: Sashko, his father and mother, grandfather Semen, great-grandmother Marusyna, and Uncle Samiilo, a wonderful mower. Lyrical digressions are places where the narrator leaves the story to share thoughts and feelings.",
+			"example": "First decide who is speaking: the child or the adult. Simple wonder, fear and naive conclusions belong to Sashko; judgments about time, memory and the people belong to the grown author. Then connect each character with a trait: the father with strength, beauty and hard work, the mother with love for planting and growing, the grandfather with kindness and wisdom, the great-grandmother with colorful curses. For genre questions, remember three signs: autobiography, film-like pictures and lyrical digressions. When you answer about the main idea, name its three parts: childhood as the source of personality, the beauty of native nature and respect for working people. Choose an example from the text for each of them.",
+			"mistakes": "Task: why is «The Enchanted Desna» called an autobiographical film story? A because it describes a historical battle; B because the author tells of his own childhood in film-like episodes; C because it is written in verse. Solution: there is no battle at its center, so A is wrong. The text is prose, so C is wrong. The hero Sashko is the author as a child, and the episodes follow one another like shots. The answer is B. Try it: which river is named in the title? (Answer: the Desna.)",
+			"practice": "The work is not an exact document: memories are colored by imagination and by the adult’s view. Common mistakes are calling it a novel or a poem instead of a film story, confusing the great-grandmother who curses with the mother, and taking little Sashko and the adult narrator for two unrelated people. Another mistake is to see only funny episodes and miss the serious thoughts about the hard life of peasants and the value of their work.",
+			"related": "Literary kinds and genres (#1); Figures of speech (#2); Mykhailo Kotsiubynsky (#59)"
+		},
+		"ua": {
+			"idea": "Олександр Довженко (1894–1956) був українським кінорежисером і письменником, народився біля Сосниці на Чернігівщині. Світ знає його насамперед за фільмами, але він писав і прозу. Над «Зачарованою Десною» Довженко працював багато років, почавши під час Другої світової війни, коли був змушений жити далеко від України. Твір опубліковано 1956 року, того самого року, коли автор помер. Відірваний від дому, Довженко звернувся до спогадів дитинства, щоб зрозуміти, звідки взялися його відчуття краси та любов до свого народу.",
+			"rules": "Твір показує, що характер людини починається в дитинстві: у родині, праці та близькості до природи. У ньому є два погляди на світ. Малий Сашко бачить усе як диво, змішує дійсність із фантазією та буквально сприймає слова дорослих. Дорослий оповідач озирається назад, осмислює те життя та говорить про пам’ять, красу, бідність і гідність людей праці. Тому теплий гумор стоїть поруч із серйозними роздумами. Десна тут більше, ніж річка: це символ дитинства, чистоти й рідної землі. Праця в полі та на городі показана не лише як тяжкий обов’язок, а й як джерело гідності та краси. Автор захищає право людини пам’ятати своє минуле, навіть бідне, і не соромитися його.",
+			"method": "Кіноповість є прозовим твором, написаним із кінематографічним баченням: яскраві картини, окремі епізоди, що змінюються, наче кадри, виразні звуки й кольори. Твір автобіографічний: в основі лежить дитинство самого автора. Єдиного напруженого сюжету немає, епізоди об’єднує постать оповідача. Персонажі: Сашко, його батько й мати, дід Семен, прабаба Марусина та дядько Самійло, чудовий косар. Ліричні відступи є місцями, де оповідач відходить від подій, щоб поділитися думками й почуттями.",
+			"example": "Спочатку визначте, хто говорить: дитина чи дорослий. Простодушне здивування, страх і наївні висновки належать Сашкові, а міркування про час, пам’ять і народ належать дорослому авторові. Потім поєднайте кожного персонажа з рисою: батька із силою, вродою та працьовитістю, матір із любов’ю садити й вирощувати, діда з добротою та мудрістю, прабабу з барвистими прокльонами. У питаннях про жанр пам’ятайте три ознаки: автобіографічність, кінематографічні картини та ліричні відступи. Відповідаючи про головну думку, згадайте три її складники: дитинство як джерело особистості, красу рідної природи та повагу до людей праці. Приклад із тексту добирайте до кожного з них окремо.",
+			"mistakes": "Завдання: чому «Зачаровану Десну» називають автобіографічною кіноповістю? А тому що вона описує історичну битву; Б тому що автор розповідає про власне дитинство в епізодах, схожих на кадри; В тому що вона написана віршами. Розв’язання: битва не є центром твору, отже, А хибне. Текст прозовий, тому В теж хибне. Герой Сашко є автором у дитинстві, а епізоди змінюють один одного, наче кадри. Відповідь: Б. Спробуйте самі: яку річку названо в заголовку? (Відповідь: Десну.)",
+			"practice": "Твір не є точним документом: спогади забарвлені уявою та поглядом дорослої людини. Типові помилки: називати його романом чи поемою замість кіноповісті, плутати прабабу, яка проклинає, з матір’ю, а малого Сашка й дорослого оповідача вважати двома не пов’язаними особами. Ще одна помилка полягає в тому, щоб бачити лише смішні епізоди й не помічати серйозних роздумів про тяжке життя селян і цінність їхньої праці.",
+			"related": "Літературні роди і жанри (#1); Художні засоби (#2); Михайло Коцюбинський (#59)"
+		}
+	}
+}

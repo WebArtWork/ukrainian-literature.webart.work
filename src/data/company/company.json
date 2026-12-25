@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Ukrainian Literature",
+	"title": "Ukrainian Literature | Learn it, practise it, prove it",
+	"description": "30 Ukrainian Literature theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"siteUrl": "https://ukrainian-literature.webart.work",
+	"image": "https://ukrainian-literature.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Ukrainian Literature | Learn it, practise it, prove it",
+		"description": "30 Ukrainian Literature theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Ukrainian Literature | Learn it, practise it, prove it",
+			"description": "30 Ukrainian Literature theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Ukrainian Literature theories",
+			"description": "Explore all 30 Ukrainian Literature theories across 13 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Ukrainian Literature theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Ukrainian Literature theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Ukrainian Literature practice",
+			"description": "Ukrainian Literature questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Ukrainian Literature climb",
+			"description": "Ukrainian Literature questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Ukrainian Literature World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Ukrainian Literature handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Ukrainian Literature learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Ukrainian Literature.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Ukrainian Literature profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/001-literary-kinds-and-genres": {
+			"title": "Literary kinds and genres",
+			"description": "Literature is divided into three kinds: epic, lyric and drama. An epic work tells about events, a lyric one conveys feelings and thoughts, and a drama shows action through the char",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/002-figures-of-speech": {
+			"title": "Figures of speech",
+			"description": "Figures of speech make language vivid and expressive. Tropes are words used in a figurative meaning: epithet, metaphor, personification, hyperbole. Stylistic figures are special wa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/009-folk-songs-ballads-and-the-songs-of-marusia-churai": {
+			"title": "Folk songs, ballads and the songs of Marusia Churai",
+			"description": "Folk lyric songs convey the feelings of ordinary people: love, parting, longing, a hard fate. A ballad is a song with a dramatic event, often tragic. Tradition names the Poltava si",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/010-historical-songs-and-dumas": {
+			"title": "Historical songs and dumas",
+			"description": "Historical songs and dumas are folk works about events and heroes of the past, especially the Cossack age. A historical song has stanzas and a melody for singing. A duma is a longe",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/019-the-tale-of-bygone-years": {
+			"title": "The Tale of Bygone Years",
+			"description": "«The Tale of Bygone Years» («Повість минулих літ») is a chronicle compiled in Kyiv at the beginning of the 12th century. It is usually linked with Nestor, a monk of the Kyiv Cave M",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/020-the-tale-of-ihors-campaign": {
+			"title": "The Tale of Ihor's Campaign",
+			"description": "The Tale of Ihor's Campaign («Слово про похід Ігорів») is a heroic poem of Kyivan Rus written at the end of the twelfth century by an unknown author. It tells how in 1185 Prince Ih",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/021-hryhorii-skovoroda": {
+			"title": "Hryhorii Skovoroda",
+			"description": "Hryhorii Skovoroda (1722–1794) was a Ukrainian philosopher, poet and teacher of the Baroque age who spent the last part of his life wandering. He taught that a person becomes happy",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/027-kotliarevsky-eneida": {
+			"title": "Kotliarevsky: Eneida",
+			"description": "\"Eneida\" («Енеїда») by Ivan Kotliarevsky is the first major work of new Ukrainian literature written in the living spoken language. The first three parts appeared in 1798. It is a ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/028-kotliarevsky-natalka-from-poltava": {
+			"title": "Kotliarevsky: Natalka from Poltava",
+			"description": "\"Natalka from Poltava\" («Наталка Полтавка») is a play with songs by Ivan Kotliarevsky, first staged in 1819. It is considered the first social drama of new Ukrainian literature. Th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/035-shevchenko-kateryna": {
+			"title": "Shevchenko: Kateryna",
+			"description": "\"Kateryna\" («Катерина») is a poem by Taras Shevchenko included in the first \"Kobzar\" (1840). A village girl falls in love with an officer of the Russian army, who leaves her. She g",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/036-shevchenko-the-political-poems-and-the-testament": {
+			"title": "Shevchenko: the political poems and the Testament",
+			"description": "In 1843–1845 Shevchenko wrote poems that he later copied into an album called \"Three Years\" («Три літа»). They speak openly against tsarism, serfdom and the indifference of the edu",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/043-kulish-the-black-council": {
+			"title": "Kulish: The Black Council",
+			"description": "\"The Black Council\" («Чорна рада») by Panteleimon Kulish, published in full in 1857, is the first Ukrainian historical novel. It shows the struggle for the hetman's mace in 1663, a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/044-nechui-levytsky-the-kaidash-family": {
+			"title": "Nechui-Levytsky: The Kaidash Family",
+			"description": "\"The Kaidash Family\" («Кайдашева сім’я») by Ivan Nechui-Levytsky is a social novella of everyday life, published in 1879. It shows a peasant family in the village of Semyhory after",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/045-panas-myrny-do-oxen-low-when-mangers-are-full": {
+			"title": "Panas Myrny: Do Oxen Low When Mangers Are Full?",
+			"description": "\"Do Oxen Low When Mangers Are Full?\" («Хіба ревуть воли, як ясла повні?») is a social and psychological novel by Panas Myrny and Ivan Bilyk, printed in Geneva in 1880. It shows how",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/046-karpenko-kary-martyn-borulia": {
+			"title": "Karpenko-Kary: Martyn Borulia",
+			"description": "\"Martyn Borulia\" («Мартин Боруля») is a comedy by Ivan Karpenko-Kary, written in 1886. A well-off farmer wants to be recognized as a nobleman and changes the whole life of his fami",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/053-franko-zakhar-berkut": {
+			"title": "Franko: Zakhar Berkut",
+			"description": "\"Zakhar Berkut\" («Захар Беркут») is Ivan Franko's historical novella about the Carpathian community of Tukhlia, which faced the Mongols in 1241. Its elder, Zakhar Berkut, teaches p",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/054-franko-the-lyric-poem-and-moses": {
+			"title": "Franko: the lyric poem and Moses",
+			"description": "Two works show different sides of Ivan Franko. The lyric poem \"Why do you appear to me in my dreams?..\" («Чого являєшся мені у сні?..») from the collection \"Withered Leaves\" speaks",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/059-mykhailo-kotsiubynsky": {
+			"title": "Mykhailo Kotsiubynsky",
+			"description": "Mykhailo Kotsiubynsky is a master of impressionism, which shows the world through a person's impressions, colors and sounds. In the novella \"Intermezzo\" an artist, exhausted by hum",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/060-stefanyk-the-stone-cross": {
+			"title": "Stefanyk: The Stone Cross",
+			"description": "\"The Stone Cross\" («Камінний хрест») is Vasyl Stefanyk's novella about a Pokuttia farmer, Ivan Didukh, who has to emigrate to Canada. All his life he worked on a barren hill, and n",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/061-lesia-ukrainka": {
+			"title": "Lesia Ukrainka",
+			"description": "Lesia Ukrainka is a poet and playwright whose works affirm strength of spirit. In the poem \"Contra spem spero!\" (Latin for \"I hope against hope\") the speaker refuses to give in to ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/071-pavlo-tychyna": {
+			"title": "Pavlo Tychyna",
+			"description": "Pavlo Tychyna (1891–1967) is a poet whose early collection \"Solar Clarinets\" (Сонячні кларнети, 1918) joined poetry with music and light. For school you study three poems from this",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/072-khvylovy-i-a-romance": {
+			"title": "Khvylovy: I (A Romance)",
+			"description": "\"I (A Romance)\" (Я (Романтика), 1924) is a short story by Mykola Khvylovy about a man torn in two. The narrator heads a revolutionary tribunal that sends people to death, yet he lo",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/073-pidmohylny-the-city": {
+			"title": "Pidmohylny: The City",
+			"description": "\"The City\" (Місто, 1928) by Valerian Pidmohylny is a novel about Stepan Radchenko, a young villager who comes to Kyiv to study and then return home. The city changes him: he become",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/074-mykola-kulish-myna-mazailo": {
+			"title": "Mykola Kulish: Myna Mazailo",
+			"description": "\"Myna Mazailo\" (Мина Мазайло, written in 1928) is a satirical comedy by Mykola Kulish. A Kharkiv office worker is ashamed of his Ukrainian surname and wants to change it to a Russi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/087-bahriany-the-tiger-trappers": {
+			"title": "Bahriany: The Tiger Trappers",
+			"description": "\"The Tiger Trappers\" (Тигролови) is an adventure novel by the émigré writer Ivan Bahriany. Hryhorii Mnohohrishny, a young prisoner, jumps from a train that is taking convicts to th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/093-dovzhenko-the-enchanted-desna": {
+			"title": "Dovzhenko: The Enchanted Desna",
+			"description": "«The Enchanted Desna» («Зачарована Десна») by Oleksandr Dovzhenko is an autobiographical film story about childhood in a peasant family by the Desna River. The adult author remembe",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/099-vasyl-symonenko": {
+			"title": "Vasyl Symonenko",
+			"description": "Vasyl Symonenko was a poet and journalist of the Sixtiers generation who lived only 28 years. His poems speak about the worth of every person, love for Ukraine and for one’s mother",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/100-lina-kostenko-marusia-churai": {
+			"title": "Lina Kostenko: Marusia Churai",
+			"description": "«Marusia Churai» by Lina Kostenko is a historical novel in verse about a gifted singer from Poltava in the age of the Khmelnytsky uprising. She is tried for poisoning her beloved H",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/101-vasyl-stus": {
+			"title": "Vasyl Stus",
+			"description": "Vasyl Stus was a poet and dissident who defended human rights and the Ukrainian language and culture, spent many years in Soviet camps and died there in 1985. His poetry is stoic: ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/113-postmodernism-and-literature-today": {
+			"title": "Postmodernism and literature today",
+			"description": "Postmodernism is a trend in culture of the late 20th and early 21st centuries that doubts single truths and plays with texts of the past. It mixes styles and genres, uses irony and",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

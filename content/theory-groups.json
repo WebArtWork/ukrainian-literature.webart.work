@@ -1,0 +1,15 @@
+[
+	{"id": "literary-theory", "label": "Literary theory", "labelUa": "Теорія літератури", "from": 1, "to": 8},
+	{"id": "folk-literature", "label": "Folk literature", "labelUa": "Усна народна творчість", "from": 9, "to": 18},
+	{"id": "old-ukrainian-literature", "label": "Old Ukrainian literature", "labelUa": "Давня українська література", "from": 19, "to": 26},
+	{"id": "new-literature-kotliarevsky-and-the-early-19th-century", "label": "New literature: Kotliarevsky and the early 19th century", "labelUa": "Нова література: Котляревський і перша половина XIX ст.", "from": 27, "to": 34},
+	{"id": "taras-shevchenko", "label": "Taras Shevchenko", "labelUa": "Тарас Шевченко", "from": 35, "to": 42},
+	{"id": "realist-prose-and-theatre", "label": "Realist prose and theatre", "labelUa": "Реалістична проза і театр другої половини XIX ст.", "from": 43, "to": 52},
+	{"id": "ivan-franko", "label": "Ivan Franko", "labelUa": "Іван Франко", "from": 53, "to": 58},
+	{"id": "modernism-at-the-turn-of-the-century", "label": "Modernism at the turn of the century", "labelUa": "Модернізм кінця XIX і початку XX ст.", "from": 59, "to": 70},
+	{"id": "the-executed-renaissance-and-the-1920s-and-1930s", "label": "The Executed Renaissance and the 1920s and 1930s", "labelUa": "«Розстріляне відродження» і література 1920–1930-х років", "from": 71, "to": 86},
+	{"id": "western-ukraine-and-migr-writers", "label": "Western Ukraine and émigré writers", "labelUa": "Література Західної України та еміграції", "from": 87, "to": 92},
+	{"id": "war-and-post-war-literature", "label": "War and post-war literature", "labelUa": "Література воєнних і повоєнних років", "from": 93, "to": 98},
+	{"id": "the-sixtiers-and-dissident-poets", "label": "The Sixtiers and dissident poets", "labelUa": "Шістдесятники та поети-дисиденти", "from": 99, "to": 112},
+	{"id": "present-day-literature", "label": "Present-day literature", "labelUa": "Сучасний літературний процес", "from": 113, "to": 122}
+]

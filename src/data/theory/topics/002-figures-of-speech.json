@@ -1,0 +1,52 @@
+{
+	"n": 2,
+	"slug": "002-figures-of-speech",
+	"title": {
+		"en": "Figures of speech",
+		"ua": "Художні засоби"
+	},
+	"short": {
+		"en": "Figures of speech make language vivid and expressive. Tropes are words used in a figurative meaning: epithet, metaphor, personification, hyperbole. Stylistic figures are special ways of building a sentence: anaphora, antithesis, gradation, rhetorical question. Sound devices play with repeated sounds. For example, in Taras Shevchenko's line «Реве та стогне Дніпр широкий» the river roars and groans like a living being: this is personification.",
+		"ua": "Художні засоби роблять мову яскравою та виразною. Тропи є словами, вжитими в переносному значенні: епітет, метафора, персоніфікація, гіпербола. Стилістичні фігури є особливою будовою висловлювання: анафора, антитеза, градація, риторичне запитання. Звукові засоби грають повторенням звуків. Наприклад, у рядку Тараса Шевченка «Реве та стогне Дніпр широкий» річка реве й стогне, наче жива істота: це персоніфікація."
+	},
+	"labels": {
+		"en": [
+			"Background",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Передумови",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The study of expressive speech began in antiquity, where orators learned how to persuade listeners. Many terms, such as metaphor, anaphora and antithesis, come from Greek. Writers and folk singers use these devices to make the reader see, hear and feel. The question for a student is not only what a device is called but what it does: it paints an image, stresses a thought, shows a mood or creates a rhythm. Tasks ask you to recognize a device in a line of a poem, a song or prose.",
+			"rules": "A trope changes or enriches the meaning of a word. A stylistic figure changes the construction of speech: the order, repetition or contrast of words. So you first ask whether a word means something other than usual, and then look at how the phrase is built. Sound devices work through the repetition of consonants or vowels. One line can contain several devices at once, and each does its own work.",
+			"method": "Tropes. Epithet: an artistic attribute (чистеє поле, a constant epithet in folklore). Simile: a comparison with «як», «мов», «наче». Metaphor: transfer of meaning by likeness (золото осені). Personification: the lifeless gets human features. Metonymy: transfer by closeness (випив склянку). Synecdoche: a part instead of the whole (сюди не ступала жодна нога). Hyperbole: exaggeration. Litotes: understatement. Irony: mocking praise. Allegory: an abstract idea in a concrete image. Symbol: an image with a deeper sense. Periphrasis: a description instead of a name. Oxymoron: joining opposites (дзвінка тиша). Figures. Anaphora: same beginnings. Epiphora: same endings. Antithesis: contrast. Gradation: growing or fading row. Inversion: unusual word order. Parallelism: similar construction. Ellipsis: a word left out. Rhetorical question and address need no answer. Asyndeton: no conjunctions; polysyndeton: many conjunctions. Sound: alliteration (consonants), assonance (vowels).",
+			"example": "Read the line and underline the striking words. Ask: is something compared with a marker word? Then it is a simile. Is one thing named by another because they are alike? Metaphor. Does an object act like a person? Personification. Then check the beginnings and endings of the lines, repeated words and opposites. Finally, read aloud and listen for repeated sounds. Choose the device that the underlined words clearly show, not any device that the whole poem may contain.",
+			"mistakes": "Task: Shevchenko advises «І чужому научайтесь» and at once adds that one must not renounce one's own. Which device is this: epithet, antithesis or hyperbole? Solution: the poet puts side by side the foreign and one's own, two opposite notions. No word describes an object, so it is not an epithet. Nothing is exaggerated, so it is not hyperbole. The answer is antithesis. Try it: which device is in the phrase \"tears flowed like a river\"? (Answer: simile, which also has exaggeration.)",
+			"practice": "A simile has a marker word or an equivalent form, while a metaphor names the thing directly. Personification is often treated as a kind of metaphor, so a test usually asks for the more exact name. Common mistakes: calling every adjective an epithet, although «дерев’яний стіл» only names the material; mixing up anaphora and epiphora; confusing metonymy (closeness) with metaphor (likeness); calling repetition of vowels alliteration.",
+			"related": "Literary kinds and genres (#1); Folk songs, ballads and the songs of Marusia Churai (#9); Historical songs and dumas (#10)"
+		},
+		"ua": {
+			"idea": "Виразну мову почали вивчати ще в давнину, коли оратори вчилися переконувати слухачів. Багато термінів, як-от метафора, анафора, антитеза, походять із грецької мови. Письменники та народні співці вживають ці засоби, щоб читач бачив, чув і відчував. Учневі важливо знати не лише назву засобу, а і його роль: він малює образ, наголошує думку, передає настрій чи створює ритм. У завданнях треба впізнати засіб у рядку вірша, пісні чи прози.",
+			"rules": "Троп змінює або збагачує значення слова. Стилістична фігура змінює будову мовлення: порядок, повтор чи зіставлення слів. Тому спочатку запитайте, чи означає слово щось інше, ніж звичайно, а потім подивіться, як побудовано фразу. Звукові засоби діють через повторення приголосних або голосних. В одному рядку може бути кілька засобів одразу, і кожен виконує свою роботу.",
+			"method": "Тропи. Епітет: художнє означення (чистеє поле, постійний епітет у фольклорі). Порівняння: зіставлення зі словами «як», «мов», «наче». Метафора: перенесення значення за подібністю (золото осені). Персоніфікація: неживе набуває людських рис. Метонімія: перенесення за суміжністю (випив склянку). Синекдоха: частина замість цілого (сюди не ступала жодна нога). Гіпербола: перебільшення. Літота: применшення. Іронія: насмішкувата похвала. Алегорія: абстрактна думка в конкретному образі. Символ: образ із глибшим змістом. Перифраза: опис замість назви. Оксиморон: поєднання протилежного (дзвінка тиша). Фігури. Анафора: однаковий початок рядків. Епіфора: однакове закінчення. Антитеза: протиставлення. Градація: наростання чи спадання. Інверсія: незвичний порядок слів. Паралелізм: подібна будова. Еліпсис: пропуск слова. Риторичні запитання та звертання не потребують відповіді. Асиндетон: без сполучників; полісиндетон: багато сполучників. Звуки: алітерація (приголосні), асонанс (голосні).",
+			"example": "Прочитайте рядок і підкресліть виразні слова. Запитайте: чи є зіставлення зі словом-показником? Тоді це порівняння. Чи названо одне іншим через подібність? Це метафора. Чи предмет діє, як людина? Це персоніфікація. Потім перевірте початки й кінці рядків, повторені слова та протилежності. Наприкінці прочитайте вголос і прислухайтеся до повторів звуків. Обирайте засіб, який чітко показують саме підкреслені слова, а не будь-який із тих, що є у вірші загалом.",
+			"mistakes": "Завдання: Шевченко радить «І чужому научайтесь» і відразу додає, що не треба цуратися свого. Який це засіб: епітет, антитеза чи гіпербола? Розв’язання: поет ставить поруч чуже й своє, два протилежні поняття. Жодне слово не означує предмет, отже це не епітет. Нічого не перебільшено, тому це не гіпербола. Відповідь: антитеза. Спробуйте самі: який засіб у вислові «сльози текли, мов річка»? (Відповідь: порівняння, у якому є й перебільшення.)",
+			"practice": "Порівняння має слово-показник або рівнозначну форму, а метафора називає предмет прямо. Персоніфікацію часто вважають різновидом метафори, тому в тесті зазвичай шукають точнішу назву. Типові помилки: називати епітетом кожен прикметник, хоча «дерев’яний стіл» лише вказує на матеріал; плутати анафору з епіфорою; змішувати метонімію (суміжність) і метафору (подібність); називати повтор голосних алітерацією.",
+			"related": "Літературні роди і жанри (#1); Народні ліричні пісні та балади. Пісні Марусі Чурай (#9); Історичні пісні та думи (#10)"
+		}
+	}
+}

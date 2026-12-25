@@ -1,0 +1,52 @@
+{
+	"n": 28,
+	"slug": "028-kotliarevsky-natalka-from-poltava",
+	"title": {
+		"en": "Kotliarevsky: Natalka from Poltava",
+		"ua": "Іван Котляревський. «Наталка Полтавка»"
+	},
+	"short": {
+		"en": "\"Natalka from Poltava\" («Наталка Полтавка») is a play with songs by Ivan Kotliarevsky, first staged in 1819. It is considered the first social drama of new Ukrainian literature. The poor girl Natalka waits for her beloved Petro, while the well-off clerk wants to marry her. For example, to please her mother she agrees to the match, but when Petro returns she stands up for her love, and the story ends happily.",
+		"ua": "«Наталка Полтавка» є п’єсою з піснями Івана Котляревського, яку вперше поставили 1819 року. Її вважають першою соціально-побутовою драмою нової української літератури. Бідна дівчина Наталка чекає на коханого Петра, а одружитися з нею хоче заможний возний. Наприклад, задля матері вона погоджується на сватання, та коли Петро повертається, відстоює своє кохання, і все закінчується щасливо."
+	},
+	"labels": {
+		"en": [
+			"Author and time",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Автор і час",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Ivan Kotliarevsky wrote the play when he was connected with the Poltava theater. It was staged in 1819 and printed in 1838. One reason for writing it was Prince Shakhovskoi's play \"The Cossack Poet\", which showed Ukrainians in a distorted way. The characters of \"Natalka from Poltava\" even discuss that play. The action takes place in a village on the Vorskla river near Poltava. It was an attempt to show real folk life, speech and songs on stage without mocking ordinary people. The play lived long in the theater, and later the composer Mykola Lysenko created an opera based on it.",
+			"rules": "Natalka lives with her widowed mother Terpylykha, who became poor after her husband's ruin and death. Petro, a poor young man who had grown up close to the family, left to earn money, and there was no news of him for a long time. The clerk (vozny) Tetervakovsky courts Natalka with the help of the village elder (vybornyi) Makohonenko. Tired of her mother's pleas, Natalka agrees to the match. Petro comes back, meets the orphan Mykola and learns the news. He gives Natalka the money he has earned, so that no one reproaches her for poverty. Natalka declares that she will not marry the clerk, and he, moved by Petro's generosity, gives her up. Natalka agrees not out of a wish for wealth but out of respect and pity for her mother. So the girl finds herself between a daughter's duty and loyalty to her beloved. Petro's return forces her to choose openly, and she defends her right to decide her own fate.",
+			"method": "Genre: a social drama of everyday life in two acts with songs; the author called it an opera. Conflict: love and human dignity against social inequality and money. Natalka: honest, hardworking, loving, firm. Terpylykha: loves her daughter but fears poverty. Petro: noble and unselfish. Mykola: cheerful, direct, ready to help. Vozny: uses bookish office language, yet shows generosity at the end. Vybornyi: cunning and practical matchmaker. Songs reveal feelings and characters; Natalka opens the play with «Віють вітри, віють буйні». Matchmaking: a custom in which matchmakers ask for consent to a marriage, and the girl hands them embroidered towels (rushnyky) as a sign of agreement. Stage direction: the author's note on how the characters act.",
+			"example": "Name the character, the deed and the trait it shows. For the conflict, ask who wants what and what stands in the way. For language, compare: the clerk speaks in heavy official phrases, Natalka in clear folk speech with proverbs and songs. For the genre, remember the songs and the happy end, but also the serious social problem. Base your answer on deeds, not only on lines: a character may say one thing and do another.",
+			"mistakes": "Task: what does Petro's gift of money show? Solution: Petro believes that Natalka is already promised to another man. He does not try to buy her back or take revenge, but gives her everything he earned so that she may live without reproach. The deed shows unselfish love, and it is the turning point: it moves the clerk to give up his claim. Try it: who helps the clerk with the matchmaking? (Answer: the village elder Makohonenko.)",
+			"practice": "The happy ending depends on the clerk's sudden change of heart, so some readers see it as idealized. Common mistakes: calling the play a tragedy or a novel; saying that Natalka marries the clerk; mixing up Petro and Mykola; taking the clerk for the village elder; thinking that the songs are only decoration, although they tell what the characters feel.",
+			"related": "Kotliarevsky: Eneida (#27); Folk songs, ballads and the songs of Marusia Churai (#9); Literary kinds and genres (#1); Hryhorii Skovoroda (#21)"
+		},
+		"ua": {
+			"idea": "Іван Котляревський написав п’єсу, коли був пов’язаний з полтавським театром. Її поставили 1819 року, а надрукували 1838 року. Однією з причин написання була п’єса князя Шаховського «Козак-стихотворець», яка показувала українців викривлено. Персонажі «Наталки Полтавки» навіть обговорюють її. Дія відбувається в селі над Ворсклою біля Полтави. Це була спроба показати на сцені справжній народний побут, мову та пісні без глузування з простих людей. П’єса довго жила в театрі, а згодом на її основі композитор Микола Лисенко створив оперу.",
+			"rules": "Наталка живе з матір’ю, вдовою Терпилихою, яка зубожіла після розорення та смерті чоловіка. Петро, бідний парубок, близький до родини з юних літ, пішов на заробітки, і про нього довго не було звісток. Возний Тетерваковський сватається до Наталки за допомогою виборного Макогоненка. Наталка, змучена благаннями матері, дає згоду. Петро повертається, зустрічає сироту Миколу й дізнається новину. Він віддає Наталці зароблені гроші, щоб ніхто не докоряв їй бідністю. Наталка заявляє, що за возного не піде, а той, зворушений благородством Петра, відступається від неї. Причиною згоди Наталки є не бажання багатства, а повага до матері та жалість до неї. Тому дівчина опиняється між обов’язком дочки та вірністю коханому. Повернення Петра змушує її зробити вибір відкрито, і вона захищає своє право самій вирішувати долю.",
+			"method": "Жанр: соціально-побутова драма на дві дії з піснями; автор назвав її оперою. Конфлікт: кохання й людська гідність проти соціальної нерівності та влади грошей. Наталка: чесна, працьовита, любляча, рішуча. Терпилиха: любить доньку, але боїться злиднів. Петро: благородний і безкорисливий. Микола: веселий, прямий, готовий допомогти. Возний: говорить книжною канцелярською мовою, проте наприкінці виявляє великодушність. Виборний: хитрий і практичний сват. Пісні розкривають почуття та вдачу; Наталка починає п’єсу піснею «Віють вітри, віють буйні». Посватання: обряд, під час якого свати просять згоди на шлюб, а дівчина на знак згоди подає рушники. Ремарка: авторське пояснення, як діють герої.",
+			"example": "Назвіть персонажа, його вчинок і рису, яку цей вчинок виявляє. Щоб визначити конфлікт, з’ясуйте, хто чого хоче і що стоїть на заваді. Порівняйте мову: возний говорить важкими канцелярськими зворотами, а Наталка ясною народною мовою з прислів’ями та піснями. Визначаючи жанр, згадайте пісні й щасливу розв’язку, але також серйозну суспільну проблему. У відповіді спирайтеся на вчинки, а не лише на репліки: герой може говорити одне, а робити інше.",
+			"mistakes": "Завдання: що виявляє те, що Петро віддає гроші? Розв’язання: Петро вважає, що Наталку вже обіцяно іншому. Він не намагається її викупити чи помститися, а віддає все зароблене, щоб вона жила без докорів. Цей учинок показує безкорисливе кохання і стає поворотним: він спонукає возного відмовитися від своїх намірів. Спробуйте самі: хто допомагає возному свататися? (Відповідь: виборний Макогоненко.)",
+			"practice": "Щаслива розв’язка залежить від раптової зміни в поведінці возного, тому дехто вважає її ідеалізованою. Типові помилки: називати п’єсу трагедією чи романом; стверджувати, що Наталка виходить за возного; плутати Петра з Миколою; вважати возного виборним; думати, що пісні лише прикраса, хоча вони передають почуття героїв.",
+			"related": "Іван Котляревський. «Енеїда» (#27); Народні ліричні пісні та балади. Пісні Марусі Чурай (#9); Літературні роди і жанри (#1); Григорій Сковорода (#21)"
+		}
+	}
+}

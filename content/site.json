@@ -1,0 +1,63 @@
+{
+	"name": "Ukrainian Literature",
+	"title": "Ukrainian Literature | Learn it, practise it, prove it",
+	"description": "{theories} Ukrainian Literature theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"siteUrl": "https://ukrainian-literature.webart.work",
+	"image": "/seo/cover.jpg",
+	"logo": "/logo.svg",
+	"pages": {
+		"/theory": {
+			"title": "Ukrainian Literature theories",
+			"description": "Explore all {theories} Ukrainian Literature theories across {topics} topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Ukrainian Literature theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Ukrainian Literature theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Ukrainian Literature practice",
+			"description": "Ukrainian Literature questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Ukrainian Literature climb",
+			"description": "Ukrainian Literature questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Ukrainian Literature World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Ukrainian Literature handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Ukrainian Literature learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Ukrainian Literature.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Ukrainian Literature profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

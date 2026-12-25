@@ -1,0 +1,52 @@
+{
+	"n": 99,
+	"slug": "099-vasyl-symonenko",
+	"title": {
+		"en": "Vasyl Symonenko",
+		"ua": "Василь Симоненко"
+	},
+	"short": {
+		"en": "Vasyl Symonenko was a poet and journalist of the Sixtiers generation who lived only 28 years. His poems speak about the worth of every person, love for Ukraine and for one’s mother. For example, «Do you know that you are a human being» («Ти знаєш, що ти людина») reminds the reader that each life is unique and cannot be repeated, so it should be lived fully today.",
+		"ua": "Василь Симоненко був поетом і журналістом покоління шістдесятників, який прожив лише 28 років. Його вірші говорять про цінність кожної людини, любов до України та до матері. Наприклад, поезія «Ти знаєш, що ти людина» нагадує читачеві, що кожне життя неповторне й не повториться вдруге, тому прожити його треба повною мірою вже сьогодні."
+	},
+	"labels": {
+		"en": [
+			"Author and time",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Автор і час",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Vasyl Symonenko (1935–1963) was born in the village of Biivtsi in the Poltava region. He studied journalism at Kyiv University and worked for newspapers in Cherkasy. He belonged to the Sixtiers (shistdesiatnyky), young writers and artists of the Khrushchev thaw who defended human dignity and the national culture. Together with Les Taniuk and Alla Horska he looked for the burial places of victims of Stalin’s repressions. His collection «Silence and Thunder» («Тиша і грім», 1962) was the only poetry book published in his lifetime. He died of an illness in 1963.",
+			"rules": "At the center of his poetry is a free person who has a face, a conscience and a homeland. In «Do you know that you are a human being» the speaker addresses «you»: your smile, your pain and your eyes belong only to you, so do not waste your time and do not put off love. «I gaze into your eyes» («Задивляюсь у твої зіниці») is a passionate address to Ukraine as to a living being for whom the speaker is ready to fight. «Swans of Motherhood» («Лебеді материнства») is a lullaby in which a mother thinks about her son’s future. Symonenko writes simply and directly, so his poems are easy to read aloud. Behind this simplicity stands a demand to be honest: with oneself, with one’s mother and with one’s people. That is why his word meant a lot to people of his time.",
+			"method": "Sixtiers: the generation of the late 1950s and 1960s. Civic lyric: poetry about society and the homeland. Intimate and philosophical lyric: feelings and the meaning of life. Apostrophe: a direct address to someone or something. Personification: Ukraine appears as a person with eyes. Lullaby: a song over a cradle. In «Swans of Motherhood» the swans painted by imagination over the cradle stand for dreams, tenderness and childhood. The mother’s main thought: a person may choose friends and a life partner, but not a mother or a homeland. Symonenko’s diary notes are known under the title «Окрайці думок» (scraps of thoughts).",
+			"example": "For each poem ask three questions: who is addressed, what the speaker wants, and which images carry the feeling. «You» who is a human being points to the value of the individual. Ukraine addressed directly points to patriotic civic lyric. A mother, a cradle and swans point to «Swans of Motherhood». When you name devices, show where they work: rhetorical questions make the reader think, repetitions make the voice insistent, and the address turns a thought into a talk.",
+			"mistakes": "Task: which idea does «Swans of Motherhood» express? A a person can freely choose a homeland; B mother and homeland are not chosen; C childhood should be forgotten. Solution: the mother in the lullaby says that the son will travel far and meet friends and love. Yet there is something given from birth. So A contradicts the poem, C contradicts its tender mood, and the answer is B. Try it: which poem speaks directly to Ukraine? (Answer: «I gaze into your eyes».)",
+			"practice": "Do not confuse Symonenko with Vasyl Stus: both belong to the same generation, but Symonenko died in 1963, long before the arrests of the 1970s. Another mistake is to read «Swans of Motherhood» as a story about birds: the swans are an image from a lullaby. Students also call «Do you know that you are a human being» a love poem only, although its main thought is wider: the value of each person and of each day of life.",
+			"related": "Figures of speech (#2); Vasyl Stus (#101); Lina Kostenko: Marusia Churai (#100)"
+		},
+		"ua": {
+			"idea": "Василь Симоненко (1935–1963) народився в селі Біївці на Полтавщині. Вивчав журналістику в Київському університеті, працював у газетах Черкас. Належав до шістдесятників, молодих письменників і митців доби хрущовської відлиги, які обстоювали людську гідність і національну культуру. Разом із Лесем Танюком та Аллою Горською шукав місця поховань жертв сталінських репресій. Збірка «Тиша і грім» (1962) стала єдиною поетичною книжкою, виданою за його життя. Помер від хвороби 1963 року.",
+			"rules": "У центрі його поезії стоїть вільна людина, яка має власне обличчя, совість і батьківщину. У вірші «Ти знаєш, що ти людина» ліричний герой звертається до «ти»: твої усмішка, мука й очі належать тільки тобі, тож не марнуй часу й не відкладай любові. «Задивляюсь у твої зіниці» є пристрасним зверненням до України як до живої істоти, за яку герой готовий боротися. «Лебеді материнства» є колисковою, у якій мати думає про майбутнє свого сина. Симоненко пише просто й прямо, тому його вірші легко читати вголос. За цією простотою стоїть вимога бути чесним: перед собою, перед матір’ю та перед своїм народом. Саме тому його слово багато важило для сучасників.",
+			"method": "Шістдесятники: покоління кінця 1950-х і 1960-х років. Громадянська лірика: поезія про суспільство й батьківщину. Інтимна та філософська лірика: про почуття та сенс життя. Звертання: пряме слово до когось або чогось. Персоніфікація: Україна постає як особа з очима. Колискова: пісня над колискою. У «Лебедях материнства» лебеді, що їх малює уява над колискою, втілюють мрії, ніжність і дитинство. Головна думка матері: друзів і супутницю життя можна обирати, а матір і батьківщину не обирають. Щоденникові записи Симоненка відомі під назвою «Окрайці думок».",
+			"example": "До кожного вірша поставте три запитання: до кого звертаються, чого прагне ліричний герой і які образи несуть почуття. Звертання до «ти», яка є людиною, вказує на цінність особистості. Пряме звертання до України вказує на патріотичну громадянську лірику. Мати, колиска й лебеді вказують на «Лебедів материнства». Називаючи художні засоби, покажіть, як вони діють: риторичні запитання спонукають думати, повтори роблять голос наполегливим, а звертання перетворює думку на розмову.",
+			"mistakes": "Завдання: яку думку висловлено в «Лебедях материнства»? А людина може вільно обрати батьківщину; Б матір і батьківщину не обирають; В дитинство треба забути. Розв’язання: мати в колисковій каже, що син виросте, вирушить у дорогу, зустріне друзів і кохання. Проте є те, що дане від народження. Отже, А суперечить віршеві, В суперечить його ніжному настрою, а відповідь Б. Спробуйте самі: який вірш звернений прямо до України? (Відповідь: «Задивляюсь у твої зіниці».)",
+			"practice": "Не плутайте Симоненка з Василем Стусом: обидва належать до одного покоління, але Симоненко помер 1963 року, задовго до арештів 1970-х. Інша помилка полягає в тому, щоб читати «Лебедів материнства» як розповідь про птахів: лебеді є образом із колискової. Також учні називають «Ти знаєш, що ти людина» лише віршем про кохання, хоча його головна думка ширша: цінність кожної людини та кожного дня життя.",
+			"related": "Художні засоби (#2); Василь Стус (#101); Ліна Костенко. «Маруся Чурай» (#100)"
+		}
+	}
+}

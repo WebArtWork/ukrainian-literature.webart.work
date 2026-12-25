@@ -1,0 +1,52 @@
+{
+	"n": 73,
+	"slug": "073-pidmohylny-the-city",
+	"title": {
+		"en": "Pidmohylny: The City",
+		"ua": "Валер’ян Підмогильний. «Місто»"
+	},
+	"short": {
+		"en": "\"The City\" (Місто, 1928) by Valerian Pidmohylny is a novel about Stepan Radchenko, a young villager who comes to Kyiv to study and then return home. The city changes him: he becomes a writer, moves from one stage of life to another and leaves behind the people who were close to him. For example, at first he wants to conquer the city for the village, but later he feels that he belongs to it.",
+		"ua": "«Місто» (1928) Валер’яна Підмогильного є романом про Степана Радченка, молодого селянина, який приїздить до Києва вчитися, щоб потім повернутися додому. Місто змінює його: він стає письменником, переходить від одного етапу життя до іншого й залишає людей, які були йому близькі. Наприклад, спершу він хоче завоювати місто для села, а згодом відчуває себе його частиною."
+	},
+	"labels": {
+		"en": [
+			"Author and time",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Автор і час",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Valerian Pidmohylny (1901–1937) was born near Katerynoslav (now Dnipro). He wrote prose and translated French writers, among them Balzac, Maupassant and Anatole France. \"The City\" was published in 1928, in the years of Ukrainization, when Ukrainian culture was actively entering the cities. The writer was arrested in 1934 and executed in 1937. He belongs to the Executed Renaissance. The novel is often called one of the first Ukrainian urban novels.",
+			"rules": "The novel shows how a person conquers the city and is changed by it. Stepan arrives with ambition and with distrust of city people. Step by step he gains knowledge, money, a better home and literary fame. But the success has a price: he is often selfish and cruel to those who love him. The author does not divide people into good and bad. He studies a complex person in whom talent, vanity, doubts and instincts live side by side. That is why the novel is called intellectual and psychological. Kyiv in the novel is not only a setting but almost a character: its streets, shops, institutions and evening lights now frighten the hero and now attract him.",
+			"method": "Hero: Stepan Radchenko. He travels to Kyiv by boat on the Dnipro together with Nadiika and Levko, enters the institute of national economy and first lives in the household of the Hnidy family. Women: Nadiika, a girl from his village; Tamara Vasylivna, the older mistress of the house, whom he calls musinka; Zoska, a city girl; Rita, a ballerina. The poet Vyhorsky is his companion in talk. Stepan teaches Ukrainian, writes stories, among them \"The Razor\" (Бритва), and becomes known.",
+			"example": "Draw the hero's path as a ladder and put a woman and a home at each step. Nadiika belongs to the village past, Tamara Vasylivna to the first foothold in the city, Zoska to the wish to look like a city dweller, Rita to the time of success. Then ask what Stepan gains and loses at each step. For questions on the genre, name the city as a theme and an image, the inner reflections of the hero and the theme of creative work. Compare how Stepan looks at the city at the beginning and at the end: first as a stranger who wants to defeat it, then as a person who has found a place and work there.",
+			"mistakes": "Task: why does Stepan leave Nadiika: she returns to the village before him, she no longer matches the new life he is building, or her parents forbid the meetings? Solution: the novel does not rest on parents' bans. The turning point is Stepan's change: as he grows into the city, the girl who reminds him of the village becomes unnecessary to him. So the second answer is right. Try it: what did Stepan come to Kyiv to do at first? (Answer: to study and then return to the village.)",
+			"practice": "Do not read the novel as a simple story of a village boy spoiled by a bad city: Stepan also grows as a thinker and writer. Do not take the hero for the author. The ending is not a return to the village: Stepan stays in Kyiv and sits down to write a story about people. Zoska's fate is tragic: after their break she takes her own life. Do not confuse the novel with Myrny's prose about the village, where the city is not at the center.",
+			"related": "Mykola Kulish: Myna Mazailo (#74); Khvylovy: I (A Romance) (#72); Literary kinds and genres (#1)"
+		},
+		"ua": {
+			"idea": "Валер’ян Підмогильний (1901–1937) народився поблизу Катеринослава (нині Дніпро). Писав прозу й перекладав французьких письменників, зокрема Бальзака, Мопассана та Анатоля Франса. «Місто» вийшло 1928 року, у роки українізації, коли українська культура активно входила в міста. 1934 року письменника заарештували, а 1937 року розстріляли. Він належить до «розстріляного відродження». Твір часто називають одним із перших українських урбаністичних романів.",
+			"rules": "Роман показує, як людина підкорює місто й сама змінюється під його впливом. Степан приїздить із честолюбством і недовірою до городян. Крок за кроком він здобуває знання, гроші, краще житло й літературне визнання. Та успіх має ціну: герой часто буває егоїстичним і жорстоким до тих, хто його любить. Автор не ділить людей на добрих і поганих, а досліджує складну особистість, у якій поруч живуть талант, марнославство, сумніви та інстинкти. Тому роман називають інтелектуально-психологічним. Київ у романі не лише місце дії, а майже окремий персонаж: вулиці, крамниці, установи та вечірні вогні то відлякують героя, то ваблять його.",
+			"method": "Герой: Степан Радченко. Він пливе до Києва пароплавом по Дніпру разом із Надійкою та Левком, вступає до інституту народного господарства і спершу живе в господарстві родини Гнідих. Жінки: Надійка, дівчина з його села; Тамара Василівна, старша за нього господиня дому, яку він називає мусінькою; міська дівчина Зоська; балерина Рита. Поет Вигорський є його співрозмовником. Степан викладає українську мову, пише оповідання, зокрема «Бритву», і стає відомим.",
+			"example": "Накресліть шлях героя як сходи й поставте на кожній сходинці жінку та житло. Надійка пов’язана із сільським минулим, Тамара Василівна з першою опорою в місті, Зоська з бажанням мати вигляд городянина, Рита з часом успіху. Потім запитайте, що Степан здобуває й що втрачає на кожному кроці. У питаннях про жанр назвіть місто як тему й образ, внутрішні роздуми героя та тему творчості. Порівняйте, як Степан дивиться на місто на початку і наприкінці: спершу як чужинець, що хоче його перемогти, а потім як людина, яка знайшла в ньому своє місце та справу.",
+			"mistakes": "Завдання: чому Степан залишає Надійку: вона раніше за нього повертається в село, вона більше не відповідає новому життю, яке він будує, чи їхні зустрічі забороняють батьки? Розв’язання: роман не тримається на батьківських заборонах. Переломним є те, що змінюється сам Степан: що глибше він входить у місто, то менше йому потрібна дівчина, яка нагадує про село. Отже, правильна друга відповідь. Спробуйте самі: навіщо Степан спершу приїхав до Києва? (Відповідь: вчитися, а потім повернутися в село.)",
+			"practice": "Не читайте роман як просту історію про сільського хлопця, якого зіпсувало погане місто: Степан також росте як мислитель і письменник. Не ототожнюйте героя з автором. Фінал не є поверненням у село: Степан лишається в Києві й сідає писати повість про людей. Доля Зоськи трагічна: після розриву з ним вона накладає на себе руки. Не плутайте роман із прозою Панаса Мирного про село, де місто не стоїть у центрі.",
+			"related": "Микола Куліш. «Мина Мазайло» (#74); Микола Хвильовий. «Я (Романтика)» (#72); Літературні роди і жанри (#1)"
+		}
+	}
+}

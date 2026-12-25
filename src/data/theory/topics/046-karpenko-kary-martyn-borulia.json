@@ -1,0 +1,52 @@
+{
+	"n": 46,
+	"slug": "046-karpenko-kary-martyn-borulia",
+	"title": {
+		"en": "Karpenko-Kary: Martyn Borulia",
+		"ua": "Іван Карпенко-Карий. «Мартин Боруля»"
+	},
+	"short": {
+		"en": "\"Martyn Borulia\" («Мартин Боруля») is a comedy by Ivan Karpenko-Kary, written in 1886. A well-off farmer wants to be recognized as a nobleman and changes the whole life of his family for this. For example, he orders the children to call their parents by \"noble\" words and wants to marry his daughter to a petty official. In the end his hopes collapse. Laughter in the play goes together with sympathy for the main character.",
+		"ua": "«Мартин Боруля» є комедією Івана Карпенка-Карого, написаною 1886 року. Заможний хлібороб хоче, щоб його визнали дворянином, і заради цього перевертає все життя родини. Наприклад, він велить дітям називати батьків «панськими» словами й хоче видати доньку за дрібного чиновника. Зрештою його надії руйнуються. Сміх у п’єсі поєднано зі співчуттям до головного героя."
+	},
+	"labels": {
+		"en": [
+			"Author and time",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Автор і час",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Ivan Karpenko-Kary is the pen name of Ivan Tobilevych (1845–1907), a playwright and actor. The play belongs to the time of the Theatre of the Coryphaei, the first professional Ukrainian theatre, begun in 1882 under Marko Kropyvnytskyi. Its famous actors included Mariia Zankovetska, Panas Saksahanskyi and Mykola Sadovskyi, the last two being the author's brothers. The story draws on his father's efforts to prove noble origin. He wrote many plays about social relations in the village, among them \"A Hundred Thousand\" and \"The Master\". \"Martyn Borulia\" was written while he was in exile in Novocherkassk.",
+			"rules": "Borulia has suffered from the contempt of the lords and wants rights and respect. So he brings a lawsuit and collects papers to be entered among the nobility. Imitating the way of life of the gentry, he loses common sense: he makes the family behave unnaturally. The comic grows from the gap between his dream and reality. But the laughter is mixed with pity: he is not stupid or evil, he seeks dignity where society gives it only by birth. His wish is understandable: nobles had rights and privileges that ordinary people lacked. But he takes over outward habits mechanically, so he looks funny and harms his family.",
+			"method": "A comedy in five acts. Martyn Borulia and his wife Palazhka; daughter Marysia and son Stepan, a clerk; neighbor Hervasii Hulianytskyi and Hervasii's son Mykola, who loves Marysia; Natsiievskyi, a petty official and desired suitor; Trandalev, an agent in court affairs; the hired man Omelko. Martyn's case fails because of the spelling of the surname in documents: Borulia and Berulia. Borulia burns the papers, Natsiievskyi leaves, and Marysia can marry Mykola. Martyn is in a lawsuit with the landowner Krasovskyi, who insulted him. Palazhka grumbles but mostly obeys. The hired man Omelko does not understand the \"noble\" demands and takes orders in his own way.",
+			"example": "First name the conflict: the dream of nobility against common sense and family happiness. Then sort the characters: those who support the dream and those who suffer from it or oppose it. Marysia and Mykola stand for sincere feeling, Hervasii for sober judgment, Natsiievskyi for emptiness and calculation. For questions on comic devices, look for unnatural speech, absurd orders and misunderstandings with the servant. To explain the ending, follow the chain: insult, lawsuit, papers, \"noble\" rules, suitor, refusal, insight.",
+			"mistakes": "Task: which event destroys Borulia's hope? Solution: the daughter's wedding is a result, not the cause. The decisive blow is the refusal to recognize the nobility because of the difference in the surname. Then he burns the documents. Try it: whom does Martyn want as a husband for Marysia? (Answer: Natsiievskyi.)",
+			"practice": "The play is not only a mockery of one person: it criticizes a society that values people by rank. Martyn is not simply a negative character. Common mistakes: saying that he receives nobility at the end; thinking that Marysia loves Natsiievskyi; saying that Marysia shares her father's dream of a noble suitor; calling the play a tragedy, although it is a comedy with a serious idea.",
+			"related": "Kotliarevsky: Natalka from Poltava (#28); Mykola Kulish: Myna Mazailo (#74); Literary kinds and genres (#1)"
+		},
+		"ua": {
+			"idea": "Іван Карпенко-Карий є псевдонімом Івана Тобілевича (1845–1907), драматурга й актора. П’єса належить до доби театру корифеїв, першого професійного українського театру, що почався 1882 року під проводом Марка Кропивницького. Серед його славетних акторів були Марія Заньковецька, Панас Саксаганський і Микола Садовський, двоє останніх брати автора. В основі сюжету лежать намагання батька письменника довести дворянське походження. Карпенко-Карий написав чимало п’єс про суспільні відносини на селі, зокрема «Сто тисяч» і «Хазяїн». «Мартина Борулю» він створив у роки, коли перебував на засланні в Новочеркаську. Комедії драматурга добре грати на сцені, бо кожен персонаж має власну мову.",
+			"rules": "Боруля натерпівся панської зневаги й хоче прав і пошани. Тому судиться та збирає папери, щоб його записали до дворян. Наслідуючи панський спосіб життя, він втрачає здоровий глузд і змушує родину поводитися неприродно. Комізм виростає з невідповідності мрії та дійсності. Проте сміх змішаний зі співчуттям: Боруля не дурний і не злий, він шукає гідності там, де суспільство дає її лише за народженням. Прагнення героя зрозуміле: дворяни мали права та привілеї, яких не було в простих людей, і їх не можна було безкарно ображати. Та Боруля вважає, що дворянина визначають зовнішні звички. Він переймає їх механічно, тому виглядає смішно й шкодить близьким.",
+			"method": "Комедія на п’ять дій. Мартин Боруля та його дружина Палажка; донька Марися й син Степан, канцелярський служака; сусід Гервасій Гуляницький та його син Микола, який кохає Марисю; Націєвський, дрібний чиновник і бажаний зять; Трандалєв, повірений у судових справах; наймит Омелько. Справа Мартина провалюється через різницю в написанні прізвища в документах: Боруля та Беруля. Боруля палить папери, Націєвський від’їжджає, а Марися може вийти за Миколу. Мартин веде судову тяганину з паном Красовським, який образив його. Палажка бурчить, але здебільшого слухається чоловіка. Марися з Миколою давно люблять одне одного, а батько Миколи є давнім приятелем Борулі. Наймит Омелько не розуміє «панських» вимог і сприймає накази по-своєму, що викликає сміх.",
+			"example": "Спочатку назвіть конфлікт: мрія про дворянство проти здорового глузду та щастя родини. Потім розподіліть героїв: хто підтримує мрію, а хто від неї страждає чи заперечує її. Марися й Микола уособлюють щире почуття, Гервасій тверезу думку, Націєвський порожнечу та розрахунок. У питаннях про засоби комізму шукайте неприродну мову, безглузді накази та непорозуміння зі слугою. Щоб пояснити фінал, простежте ланцюжок: образа, позов, збирання паперів, «панські» порядки, жених, відмова, прозріння. Якщо в завданні запитують про тему, назвіть гонитву за дворянським званням і людську гідність, а не лише сімейну сварку. Якщо про рід і жанр, відповідайте: драматичний твір, комедія.",
+			"mistakes": "Завдання: яка подія руйнує надію Борулі? Розв’язання: весілля доньки є наслідком, а не причиною. Вирішальним ударом стає відмова визнати дворянство через різницю в прізвищі. Після цього він палить документи. Спробуйте самі: кого Мартин хоче за чоловіка для Марисі? (Відповідь: Націєвського.)",
+			"practice": "П’єса не лише глузує з однієї людини: вона критикує суспільство, яке цінує людей за чином. Мартин не є просто негативним героєм. Типові помилки: стверджувати, що наприкінці він здобуває дворянство; думати, що Марися кохає Націєвського; вважати, що Марися поділяє батькову мрію про жениха-чиновника; називати п’єсу трагедією, хоча це комедія із серйозною думкою. Фінал не скасовує комічного: герой позбувається ілюзії, а родина отримує шанс на звичайне щастя. Не переказуйте п’єсу як історію про злодіїв і жертв, бо її конфлікт побутовий і соціальний.",
+			"related": "Іван Котляревський. «Наталка Полтавка» (#28); Микола Куліш. «Мина Мазайло» (#74); Літературні роди і жанри (#1)"
+		}
+	}
+}
