@@ -1,74 +1,76 @@
 {
 	"_id": "",
-	"logo": "/logo.svg",
-	"name": "Ukrainian Literature",
-	"title": "Ukrainian Literature | Learn it, practise it, prove it",
-	"description": "30 Ukrainian Literature theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"logo": "/logo.png",
+	"name": "Українська література",
+	"title": "Українська література | Вивчайте й практикуйтеся",
+	"description": "Уроки української літератури з короткими й докладними поясненнями, прикладами та вправами українською й англійською.",
 	"siteUrl": "https://ukrainian-literature.webart.work",
-	"image": "https://ukrainian-literature.webart.work/logo.svg",
+	"image": "https://ukrainian-literature.webart.work/logo.png",
 	"defaultSeo": {
-		"title": "Ukrainian Literature | Learn it, practise it, prove it",
-		"description": "30 Ukrainian Literature theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"title": "Українська література | Вивчайте й практикуйтеся",
+		"description": "Уроки української літератури з короткими й докладними поясненнями, прикладами та вправами українською й англійською.",
 		"image": "/seo/cover.jpg"
 	},
 	"pageSeo": {
 		"/": {
-			"title": "Ukrainian Literature | Learn it, practise it, prove it",
-			"description": "30 Ukrainian Literature theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"title": "Українська література | Вивчайте й практикуйтеся",
+			"description": "Уроки української літератури з короткими й докладними поясненнями, прикладами та вправами українською й англійською.",
 			"image": "/seo/cover.jpg"
 		},
 		"/theory": {
-			"title": "Ukrainian Literature theories",
-			"description": "Explore all 30 Ukrainian Literature theories across 13 topics, short and detailed.",
-			"image": "/seo/cover.jpg"
+			"title": "Теорії з української літератури",
+			"description": "Читайте короткі й докладні уроки з української літератури.",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/short": {
-			"title": "Print short Ukrainian Literature theories",
-			"robots": "noindex, nofollow"
+			"title": "Короткі теорії з української літератури",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/full": {
-			"title": "Print full Ukrainian Literature theories",
-			"robots": "noindex, nofollow"
+			"title": "Повні теорії з української літератури",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/practice": {
-			"title": "Ukrainian Literature practice",
-			"description": "Ukrainian Literature questions on every lesson, checked instantly, with a rating that follows your progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Практика з української літератури",
+			"description": "Відповідайте на запитання з української літератури й одразу отримуйте результат.",
+			"image": "/seo/practice.jpg"
 		},
 		"/climb": {
-			"title": "Ukrainian Literature climb",
-			"description": "Ukrainian Literature questions matched to your rank: answer one and you climb, miss one and you drop.",
-			"image": "/seo/cover.jpg"
+			"title": "Сходження",
+			"description": "Відповідайте на запитання відповідно до вашого рейтингу й просувайтеся далі.",
+			"image": "/seo/climb.jpg"
 		},
 		"/world": {
-			"title": "Ukrainian Literature World",
-			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
-			"image": "/seo/cover.jpg"
+			"title": "Світ української літератури",
+			"description": "Відвідуйте тематичні зали, читайте теорії та відповідайте на запитання.",
+			"image": "/seo/world.jpg"
 		},
 		"/privacy": {
-			"title": "Privacy policy",
-			"description": "How Ukrainian Literature handles account information and study progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Політика конфіденційності",
+			"description": "Як ми обробляємо дані облікового запису й навчального прогресу.",
+			"image": "/seo/privacy.jpg"
 		},
 		"/support": {
-			"title": "Support",
-			"description": "Contact the Ukrainian Literature learning platform team.",
-			"image": "/seo/cover.jpg"
+			"title": "Підтримка",
+			"description": "Зв’яжіться з командою навчальної платформи.",
+			"image": "/seo/support.jpg"
 		},
 		"/licenses": {
-			"title": "Licenses and credits",
-			"description": "Software licenses and credits for Ukrainian Literature.",
-			"image": "/seo/cover.jpg"
+			"title": "Ліцензії та подяки",
+			"description": "Ліцензії програмного забезпечення та подяки авторам.",
+			"image": "/seo/licenses.jpg"
 		},
 		"/sign-in": {
-			"title": "Sign in",
+			"title": "Увійти",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/sign-in.jpg"
 		},
 		"/profile": {
-			"title": "Your Ukrainian Literature profile",
+			"title": "Ваш профіль",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/profile.jpg"
 		},
 		"/theory/001-literary-kinds-and-genres": {
 			"title": "Literary kinds and genres",
